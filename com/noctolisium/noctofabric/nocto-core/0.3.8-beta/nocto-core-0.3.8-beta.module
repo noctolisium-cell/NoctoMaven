@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.noctolisium.noctofabric",
+    "module": "nocto-core",
+    "version": "0.3.8-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "nocto-core-0.3.8-beta.jar",
+          "url": "nocto-core-0.3.8-beta.jar",
+          "size": 16274655,
+          "sha512": "de478c95632489c5cfeabe8807e69cc3b518a162aa6c8363a7a7f081e8f53b711dbce1eb1419a34163551406d381a6a2ade6a9295d222a28aa36b37af7a440a5",
+          "sha256": "6d11cdb3444e1bbe92ff42b7e0c09187b15ce0c034167bfe1d61b2554c0c38f4",
+          "sha1": "920e98590dcb078895d69f78dbf9b0909615ee41",
+          "md5": "fbd2c175f9091416d949d347487be20a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "com.noctolisium.noctofabricapi",
+          "module": "noctofabric-api",
+          "version": {
+            "requires": "0.2.8-beta+26.4.1"
+          }
+        },
+        {
+          "group": "com.noctolisium.noctofabric",
+          "module": "nocto-api",
+          "version": {
+            "requires": "0.3.8-beta"
+          }
+        },
+        {
+          "group": "com.noctolisium.noctofabric",
+          "module": "nocto-patch",
+          "version": {
+            "requires": "0.3.8-beta"
+          }
+        },
+        {
+          "group": "org.xerial",
+          "module": "sqlite-jdbc",
+          "version": {
+            "requires": "3.49.1.0"
+          }
+        },
+        {
+          "group": "org.postgresql",
+          "module": "postgresql",
+          "version": {
+            "requires": "42.7.5"
+          }
+        },
+        {
+          "group": "com.zaxxer",
+          "module": "HikariCP",
+          "version": {
+            "requires": "6.2.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nocto-core-0.3.8-beta.jar",
+          "url": "nocto-core-0.3.8-beta.jar",
+          "size": 16274655,
+          "sha512": "de478c95632489c5cfeabe8807e69cc3b518a162aa6c8363a7a7f081e8f53b711dbce1eb1419a34163551406d381a6a2ade6a9295d222a28aa36b37af7a440a5",
+          "sha256": "6d11cdb3444e1bbe92ff42b7e0c09187b15ce0c034167bfe1d61b2554c0c38f4",
+          "sha1": "920e98590dcb078895d69f78dbf9b0909615ee41",
+          "md5": "fbd2c175f9091416d949d347487be20a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "nocto-core-0.3.8-beta-sources.jar",
+          "url": "nocto-core-0.3.8-beta-sources.jar",
+          "size": 363273,
+          "sha512": "3bacb3a20804531d7b1879dd6472e10e87044a9c710e2706c93262750c40701062ae88bef816081fd62a5e3e751b404e1a45fc01f659273e7d253335556d9c97",
+          "sha256": "7fed226baf3d15b09dc12a3566c243b05d3d5b7d0270691ef7ce9d94bde487d5",
+          "sha1": "02c28449a361e2ce7481a3331dd2337e39255aa5",
+          "md5": "1a5fa60eaed9cd66bcdcbd0aa961e221"
+        }
+      ]
+    }
+  ]
+}

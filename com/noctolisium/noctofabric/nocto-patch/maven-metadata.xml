@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>com.noctolisium.noctofabric</groupId>
+  <artifactId>nocto-patch</artifactId>
+  <versioning>
+    <latest>0.3.8-beta</latest>
+    <release>0.3.8-beta</release>
+    <versions>
+      <version>0.3.8-beta</version>
+    </versions>
+    <lastUpdated>20261227122656</lastUpdated>
+  </versioning>
+</metadata>

@@ -1,0 +1,40 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoctoFabric Maven Repository</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0f1218; color: #e6edf3; max-width: 780px; margin: 48px auto; padding: 0 20px; line-height: 1.6; }
+    h1 { color: #7ee787; margin-bottom: 4px; }
+    code, pre { background: #161b22; border: 1px solid #30363d; border-radius: 6px; font-family: Consolas, monospace; }
+    code { padding: 2px 6px; }
+    pre { padding: 14px; overflow-x: auto; }
+    a { color: #58a6ff; }
+    .meta { color: #8b949e; margin-top: 0; }
+  </style>
+</head>
+<body>
+  <h1>NoctoFabric Maven Repository</h1>
+  <p class="meta">Official static Maven repository for <a href="https://github.com/noctolisium-cell/NoctoFabric">NoctoFabric</a> and <a href="https://github.com/noctolisium-cell/NoctoFabricAPI">NoctoFabricAPI</a> (MC 26.4.1 / Java 25).</p>
+  <h2>Gradle (Kotlin DSL)</h2>
+  <pre>repositories {
+    maven("https://noctolisium-cell.github.io/maven/")
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly("com.noctolisium.noctofabric:nocto-api:0.3.8-beta")
+    compileOnly("com.noctolisium.noctofabricapi:noctofabric-api:0.2.8-beta+26.4.1")
+}</pre>
+  <h2>Published Artifacts</h2>
+  <ul>
+    <li><code>com.noctolisium.noctofabric:nocto-api:0.3.8-beta</code></li>
+    <li><code>com.noctolisium.noctofabric:nocto-loader:0.3.8-beta</code></li>
+    <li><code>com.noctolisium.noctofabric:nocto-patch:0.3.8-beta</code></li>
+    <li><code>com.noctolisium.noctofabric:nocto-core:0.3.8-beta</code></li>
+    <li><code>com.noctolisium.noctofabricapi:noctofabric-api:0.2.8-beta+26.4.1</code></li>
+    <li><code>com.noctolisium.noctofabricapi:nocto-fabric-compat:0.2.8-beta+26.4.1</code></li>
+  </ul>
+</body>
+</html>

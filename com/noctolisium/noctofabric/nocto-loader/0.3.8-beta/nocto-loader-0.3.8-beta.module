@@ -1,0 +1,168 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.noctolisium.noctofabric",
+    "module": "nocto-loader",
+    "version": "0.3.8-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.ow2.asm",
+          "module": "asm",
+          "version": {
+            "requires": "9.8"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-commons",
+          "version": {
+            "requires": "9.8"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-tree",
+          "version": {
+            "requires": "9.8"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-util",
+          "version": {
+            "requires": "9.8"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.16"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nocto-loader-0.3.8-beta.jar",
+          "url": "nocto-loader-0.3.8-beta.jar",
+          "size": 24044,
+          "sha512": "8c9d88921b4f7d168543fce778dffce786c48cdff657d8b3fd324655ab067eba0417448e40347a8ccc544cfc305a8117033609000a5325a1acdec656af144320",
+          "sha256": "b3ee9c8d567bd3bf86eb287681f83c3400fd056d51c4ce8e43a0fe8006873ce1",
+          "sha1": "7195fd4a410cfb9f1343c94241ffa7d6ecbca981",
+          "md5": "c4ecb40d56010031d1126206c17e801a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.ow2.asm",
+          "module": "asm",
+          "version": {
+            "requires": "9.8"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-commons",
+          "version": {
+            "requires": "9.8"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-tree",
+          "version": {
+            "requires": "9.8"
+          }
+        },
+        {
+          "group": "org.ow2.asm",
+          "module": "asm-util",
+          "version": {
+            "requires": "9.8"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.16"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nocto-loader-0.3.8-beta.jar",
+          "url": "nocto-loader-0.3.8-beta.jar",
+          "size": 24044,
+          "sha512": "8c9d88921b4f7d168543fce778dffce786c48cdff657d8b3fd324655ab067eba0417448e40347a8ccc544cfc305a8117033609000a5325a1acdec656af144320",
+          "sha256": "b3ee9c8d567bd3bf86eb287681f83c3400fd056d51c4ce8e43a0fe8006873ce1",
+          "sha1": "7195fd4a410cfb9f1343c94241ffa7d6ecbca981",
+          "md5": "c4ecb40d56010031d1126206c17e801a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "nocto-loader-0.3.8-beta-sources.jar",
+          "url": "nocto-loader-0.3.8-beta-sources.jar",
+          "size": 11557,
+          "sha512": "f4d14cb6ea71f42e67fba9b205f08349628f5ac64f4531c55dedbc39088b7518c8f58c8b060ebfb559d389f1fd4c893a2e11bffc028446afb366760bdec35bf3",
+          "sha256": "0b3144b8cc23b3e37bf74185e560b50898fc5bac59b9a3513deda29221e44a92",
+          "sha1": "0d02790dd9b23c2c9d21b2935e8ab47d925d0851",
+          "md5": "51bd50d6fd4c7804cc9f88ee3b66ce08"
+        }
+      ]
+    }
+  ]
+}

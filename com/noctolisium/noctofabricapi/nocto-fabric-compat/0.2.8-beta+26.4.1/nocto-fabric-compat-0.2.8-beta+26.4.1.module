@@ -1,0 +1,103 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.noctolisium.noctofabricapi",
+    "module": "nocto-fabric-compat",
+    "version": "0.2.8-beta+26.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "nocto-fabric-compat-0.2.8-beta+26.4.1.jar",
+          "url": "nocto-fabric-compat-0.2.8-beta+26.4.1.jar",
+          "size": 17591,
+          "sha512": "5a7ded16ae6801a742f6204faaa7a5810ea94088f1a03d3d4d81b9221835d1c03483b1b41d774d8a1d864865cbaa65ea46019fdd2b954bf20f9c35b9a12fe7af",
+          "sha256": "fa18410331fd3a48c4a645c0302364d698b41de1547d4cc807cfeecb5517035e",
+          "sha1": "e22df811228ae761eecc75d64c72cf4795dc8100",
+          "md5": "9d89a3a91de70e290fab595146059ab9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.noctolisium.noctofabric",
+          "module": "nocto-loader",
+          "version": {
+            "requires": "0.3.8-beta"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.16"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nocto-fabric-compat-0.2.8-beta+26.4.1.jar",
+          "url": "nocto-fabric-compat-0.2.8-beta+26.4.1.jar",
+          "size": 17591,
+          "sha512": "5a7ded16ae6801a742f6204faaa7a5810ea94088f1a03d3d4d81b9221835d1c03483b1b41d774d8a1d864865cbaa65ea46019fdd2b954bf20f9c35b9a12fe7af",
+          "sha256": "fa18410331fd3a48c4a645c0302364d698b41de1547d4cc807cfeecb5517035e",
+          "sha1": "e22df811228ae761eecc75d64c72cf4795dc8100",
+          "md5": "9d89a3a91de70e290fab595146059ab9"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "nocto-fabric-compat-0.2.8-beta+26.4.1-sources.jar",
+          "url": "nocto-fabric-compat-0.2.8-beta+26.4.1-sources.jar",
+          "size": 8433,
+          "sha512": "8095fe60f6642952edd5c2e84226da020bdd3f9e5f227970a816b0fa90ce6347118fcd7ee2136a14f60b90c4a00fc2c8d4d3933e6f52c9da89fa3438ffb473cb",
+          "sha256": "7588652b6a6a90290c4d2bcba5e843e15d88dd0088641e5cb44178330f641747",
+          "sha1": "1058534237fdd4a4dc87818bffaaa5d6126582d8",
+          "md5": "7f7fb64378d66b42d8350282cb98e98b"
+        }
+      ]
+    }
+  ]
+}

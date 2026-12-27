@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.noctolisium.noctofabric",
+    "module": "nocto-api",
+    "version": "0.3.8-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "nocto-api-0.3.8-beta.jar",
+          "url": "nocto-api-0.3.8-beta.jar",
+          "size": 203608,
+          "sha512": "bcad921f50b715bb035350d4340e0b31aa842bbe882498484a693a2bbb06c634cc8ba449f17d2c3540d2c16348d660f9ce1e00f4660c3edc34de2a8ba88a977f",
+          "sha256": "5cc4d74f9fbebb5d77dd892b344b15e634cc211d05431985ca5236ceef495a18",
+          "sha1": "8ccc8ca70c8299e2acf38a142223eac9c8b6a2fe",
+          "md5": "aae47f58433f1e1e346630904b8cb168"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "nocto-api-0.3.8-beta.jar",
+          "url": "nocto-api-0.3.8-beta.jar",
+          "size": 203608,
+          "sha512": "bcad921f50b715bb035350d4340e0b31aa842bbe882498484a693a2bbb06c634cc8ba449f17d2c3540d2c16348d660f9ce1e00f4660c3edc34de2a8ba88a977f",
+          "sha256": "5cc4d74f9fbebb5d77dd892b344b15e634cc211d05431985ca5236ceef495a18",
+          "sha1": "8ccc8ca70c8299e2acf38a142223eac9c8b6a2fe",
+          "md5": "aae47f58433f1e1e346630904b8cb168"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "nocto-api-0.3.8-beta-sources.jar",
+          "url": "nocto-api-0.3.8-beta-sources.jar",
+          "size": 91478,
+          "sha512": "2d342e255901bedb2fa191c6ce2bb20dcb1a989c3f480386c0dbb55dacac2f6f486d1506958c0145e2a9059726d44f1104738dc41f0c50e4e966be8234eee6ed",
+          "sha256": "6bc7a00ee0f5b2c41b57357ee65f007f0719a063660de870063be9bd06605e44",
+          "sha1": "92b0e1703b6da56af86a2b48a49aa20144bda2aa",
+          "md5": "6756c901a229d00a3561d34480c5826b"
+        }
+      ]
+    }
+  ]
+}
